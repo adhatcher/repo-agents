@@ -1,6 +1,6 @@
 services:
   repo-agent:
-    image: ghcr.io/adhatcher-org/repo-agent:latest
+    image: ghcr.io/adhatcher/repo-agent:latest
     container_name: repo-agent
     restart: unless-stopped
     pull_policy: always
@@ -45,7 +45,7 @@ services:
     command: ["repo-agent", "daemon"]
 
   repo-agent-engineer:
-    image: ghcr.io/adhatcher-org/repo-agent:latest
+    image: ghcr.io/adhatcher/repo-agent:latest
     container_name: repo-agent-engineer
     profiles: ["engineer"]
     restart: "no"
