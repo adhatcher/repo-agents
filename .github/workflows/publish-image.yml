@@ -47,9 +47,9 @@ jobs:
           context: .
           push: true
           tags: |
-            ghcr.io/adhatcher-org/repo-agent:${{ steps.release.outputs.tag }}
-            ghcr.io/adhatcher-org/repo-agent:latest
-            ghcr.io/adhatcher-org/repo-agent:sha-${{ github.sha }}
+            ghcr.io/adhatcher/repo-agent:${{ steps.release.outputs.tag }}
+            ghcr.io/adhatcher/repo-agent:latest
+            ghcr.io/adhatcher/repo-agent:sha-${{ github.sha }}
           labels: |
             org.opencontainers.image.source=${{ github.server_url }}/${{ github.repository }}
             org.opencontainers.image.revision=${{ github.sha }}
